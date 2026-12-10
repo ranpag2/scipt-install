@@ -1,0 +1,93 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+BOOT_PKGS=(
+  grub
+  efibootmgr
+)
+
+BASE_PKGS=(
+  base
+  base-devel
+  linux-zen
+  linux-zen-headers
+  linux-firmware
+  intel-ucode
+)
+
+DRIVER_PKGS=(
+  mesa
+  intel-media-driver
+  libva-intel-driver
+  vpl-gpu-rt
+  libvpl
+  vulkan-intel
+)
+
+SERVICE_PKGS=(
+  dinit
+  elogind-dinit
+  dbus-dinit
+  networkmanager-dinit
+  iwd-dinit
+  dhcpcd-dinit
+  dnsmasq-dinit
+  firewalld-dinit
+  hostapd-dinit
+  openssh-dinit
+  zramen-dinit
+  tlp-dinit
+  tlp-pd
+  tlp-rdw
+  power-profiles-daemon-dinit
+  earlyoom-dinit
+  thermald-dinit
+  ananicy-dinit
+)
+
+FONTS_PKGS=(
+  fontconfig
+  noto-fonts
+  noto-fonts-emoji
+  noto-fonts-cjk
+  ttf-liberation
+  ttf-dejavu
+)
+
+AUDIO_PKGS=(
+  pipewire
+  pipewire-dinit
+  pipewire-pulse
+  pipewire-pulse-dinit
+  pipewire-alsa
+  pipewire-jack
+  gst-plugin-pipewire
+  libpulse
+  wireplumber
+)
+
+BLUETOOTH_PKGS=(
+  bluez
+  bluez-dinit
+  bluez-utils
+)
+
+DESKTOP_PKGS=(
+  niri
+  labwc
+  xwayland-satellite
+  xdg-desktop-portal-wlr
+  xdg-desktop-portal-gtk
+  xdg-utils
+)
+
+ADD_PKGS=(
+  kitty
+  pcmanfm-qt
+  nano
+  git
+  curl
+  wget
+  btop
+  smartmontools
+)
